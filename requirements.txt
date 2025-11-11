@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+docker
+gitpython
+python-jose
+cryptography
+passlib
+bcrypt
+python-multipart
