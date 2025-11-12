@@ -1,16 +1,12 @@
 # Deploy service
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/6d4dacc8-ddf5-445b-a595-80f83befd626" width="270"/>
-  <img src="https://github.com/user-attachments/assets/69c6d660-54c9-42aa-bac4-22bb19749e4b" width="270"/>
-  <img src="https://github.com/user-attachments/assets/93f5dfda-cf6f-4e24-ae07-11e03be27f7a" width="270"/>
+  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZnFvd3U1ZWtpMzRhY2J6eGVkdDN3dDU1bDNxbTcxY2JobHl6ZGExdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/opDRL3H2A9iLNuvbOv/giphy.gif" width="270"/>
+  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDE5dXlmZjByZzM5YzMza3kyN2Nnd2hjZGQwcnJlcml0am9keDkxdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ThrM4jEi2lBxd7X2yz/giphy.gif" width="270"/>
+  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNGgyd2JkNWs5OGJwcTlyYnlhdmtkYjIzdGRtMHR4bHdzcnVlcXFzNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/po71eupGSJFGZMgcfn/giphy.gif" width="270"/>
 </div>
 
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/b7279508-d63e-4546-8cba-c69c7bf16c47" width="270"/>
-  <img src="https://github.com/user-attachments/assets/434187eb-3449-472b-b443-03140b7c9a9f" width="270"/>
-  <img src="https://github.com/user-attachments/assets/94cab1c6-0980-45c5-a6a1-8781f536a2ef" width="270"/>
-</div>
+
 
 <h6 align="center">
   <a href="#-usage">Documentation</a>
@@ -20,11 +16,12 @@
   <a href="#-contributing">Contributing</a>
 </h6>
 
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/6d4dacc8-ddf5-445b-a595-80f83befd626" alt="Python"/>
-  <img src="https://github.com/user-attachments/assets/69c6d660-54c9-42aa-bac4-22bb19749e4b" alt="FastAPI"/>
-  <img src="https://github.com/user-attachments/assets/93f5dfda-cf6f-4e24-ae07-11e03be27f7a" alt="SQLAlchemy"/>
-</div>
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/downloads/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.104.1-green.svg)](https://fastapi.tiangolo.com/)
+[![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2.0%2B-yellow.svg)](https://www.sqlalchemy.org/)
+[![JWT](https://img.shields.io/badge/JWT-Auth-red.svg)](https://jwt.io/)
+[![Status](https://img.shields.io/badge/Status-Production%20Ready-green.svg)](https://shields.io)
 
 A secure, production-ready authentication server built with **FastAPI**, **SQLAlchemy**, and **JWT**. Provides user registration, login, and protected route access using OAuth2 Password Flow with Bearer tokens.
 
@@ -63,12 +60,12 @@ export SECRET_KEY="your-super-secret-key-here"
 ```
 ## 📦 Project Structure
 
-auth-server/
-├── auth.py 
-├── database.py 
-├── models.py 
-├── main.py 
-└── requirements.txt
+auth-server/ <br>
+├── auth.py <br>
+├── database.py <br>
+├── models.py <br>
+├── main.py <br>
+└── requirements.txt <br>
 
 
 ## 🚧 Deployment
