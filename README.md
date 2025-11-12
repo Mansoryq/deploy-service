@@ -60,3 +60,60 @@ A secure, production-ready authentication server built with **FastAPI**, **SQLAl
 
 ```bash
 export SECRET_KEY="your-super-secret-key-here"
+```
+## 📦 Project Structure
+
+auth-server/
+├── auth.py 
+├── database.py 
+├── models.py 
+├── main.py 
+└── requirements.txt
+
+
+## 🚧 Deployment
+
+### Docker (Recommended)
+
+Create a `Dockerfile`:
+
+```dockerfile
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY . .
+
+EXPOSE 8000
+
+CMD ["uvicorn", "auth:app", "--host", "0.0.0.0", "--port", "8000"]
+```
+Build and run:
+
+docker build -t auth-server .
+docker run -p 8000:8000 -e SECRET_KEY="your-production-key" auth-server
+
+
+Environment Variables (Production)
+Use .env file or environment variables:
+
+SECRET_KEY=your_very_long_random_secret_key_here
+DATABASE_URL=postgresql://user:pass@localhost/dbname
+
+Use python-dotenv to load .env automatically in main.py. 
+
+🤝 Contributing
+Contributions are welcome! Whether you're fixing bugs, improving documentation, or adding new features like refresh tokens or email verification — please open an issue or PR.
+
+See CONTRIBUTING.md for guidelines.
+
+📄 License
+This project is licensed under the MIT License — see LICENSE for details.
+```
+
+
+
+
