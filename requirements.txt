@@ -9,3 +9,4 @@ cryptography
 passlib
 bcrypt
 python-multipart
+python-dotenv
